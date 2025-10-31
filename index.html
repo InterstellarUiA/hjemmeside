@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interstellar UiA</title>
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Interstellar UiA – studentforening ved UiA som bygger romteknologi. Nå jobber vi med månerover til LOOK-konkurransen.">
+  <style>
+    :root{
+      --bg:#05060a;--text:#e8eaf2;--muted:#a0a6b8;--line:#1c2131;--accent:#84d8ff;
+    }
+    *{box-sizing:border-box}html,body{margin:0;padding:0;font-family:Inter,system-ui,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:var(--accent);text-decoration:none}a:hover{opacity:.9}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;backdrop-filter:blur(12px) saturate(1.2);background:linear-gradient(180deg,rgba(5,6,10,.85),rgba(5,6,10,.6));border-bottom:1px solid var(--line);z-index:50}
+    .bar{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}.brand img{height:30px;width:auto}.brand span{font-weight:800;letter-spacing:.3px}
+    nav ul{display:flex;list-style:none;gap:18px;margin:0;padding:0}nav a{color:var(--text);font-weight:600}nav a:hover{color:var(--accent)}
+    .cta{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:999px;background:var(--text);color:#0a0c12;font-weight:800}
+    .cta-ghost{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;border:1px solid var(--line)}
+    .hero{position:relative;min-height:72vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+    .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.6) saturate(1.1)}
+    .hero .overlay{position:absolute;inset:0;background:radial-gradient(1200px 600px at 50% -10%, #84d8ff22, transparent 60%), radial-gradient(900px 500px at 10% 20%, #bff74a10, transparent 60%)}
+    .hero .content{position:relative;z-index:2;padding:0 18px}
+    .logo-hero{width:min(280px,42vw);filter:drop-shadow(0 10px 40px rgba(132,216,255,.25))}
+    .hero h1{font-size:clamp(36px,6vw,68px);margin:16px 0 10px;letter-spacing:.4px}
+    .hero p{max-width:860px;margin:0 auto;color:#d3d8e9;font-size:clamp(16px,2.2vw,20px)}
+    .btn-row{display:flex;gap:12px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+    .purpose{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;background:rgba(255,255,255,.02)}
+    .purpose p{margin:0;color:var(--muted)}
+    section#prosjekter{padding:64px 0} .kicker{text-transform:uppercase;letter-spacing:.14em;color:#d9ff7a;font-weight:900;font-size:12px}
+    h2{font-size:clamp(26px,3.6vw,36px);margin:6px 0 16px}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
+    .project{border-top:1px solid var(--line);padding-top:14px} .project h3{margin:6px 0 8px} .project p{margin:0;color:#a8afc2}
+    section#kontakt{padding:36px 0 64px} footer{border-top:1px solid var(--line);padding:26px 0;color:#a0a6b8}
+    .sosial a{margin-right:14px;color:#a0a6b8}
+  </style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#home" aria-label="Interstellar UiA"><img src="assets/logo-white.png" alt="Interstellar UiA logo"><span>Interstellar UiA</span></a>
+  <nav aria-label="Hovedmeny"><ul><li><a href="#prosjekter">Prosjekter</a></li><li><a href="#kontakt">Kontakt</a></li></ul></nav>
+</div></header>
+
+<main id="home">
+<section class="hero">
+  <video autoplay muted playsinline loop poster="https://raw.githubusercontent.com/IntersteIIarSpace/homepage/main/background.jpg" id="hero-video">
+    <source src="https://raw.githubusercontent.com/IntersteIIarSpace/homepage/main/backgroundvideo.mp4" type="video/mp4">
+  </video>
+  <div class="overlay" aria-hidden="true"></div>
+  <div class="content">
+    <img class="logo-hero" src="assets/logo-white.png" alt="Interstellar UiA symbol" />
+    <h1>Utforsk – bygg – test</h1>
+    <p>Studentforeningen ved UiA for deg som vil bygge romteknologi i praksis. Neste store mål: <strong>månerover</strong> til LOOK-konkurransen.</p>
+    <div class="btn-row"><a class="cta" href="#prosjekter">Se prosjekter</a><a class="cta-ghost" href="mailto:contact@interstellaruia.no?subject=Interstellar%20UiA%20-%20Medlemskap&body=Heia,%20jeg%20har%20lyst%20%C3%A5%20bli%20medlem">Bli med – send e‑post</a></div>
+  </div>
+</section>
+
+<div class="wrap purpose"><p><em>Formål:</em> å samle romteknologi‑interesserte studenter ved UiA i et sosialt og teknisk miljø, med fokus på design, utvikling og produksjon av rakett‑nyttelast og romteknologi – for å engasjere medstudenter og gi praktisk erfaring.</p></div>
+
+<section id="prosjekter" class="wrap">
+  <span class="kicker">Prosjekter</span><h2>Det vi jobber med</h2>
+  <div class="projects">
+    <article class="project"><div class="meta">Flaggskip</div><h3>Månerover – LOOK</h3><p>Autonom rover for krevende terreng. Tverrfaglig arbeid innen mekanikk, elektronikk, autonomi og operasjoner.</p></article>
+    <article class="project"><div class="meta">R&amp;D</div><h3>Satellitt &amp; nyttelast</h3><p>Små nyttelaster og bakkesegment. Telemetri, kraft, sensorer og integrasjon.</p></article>
+    <article class="project"><div class="meta">Langsiktig</div><h3>Rakett &amp; test</h3><p>Testbenk og fremdrift – med fokus på sikkerhet, prosedyre og dokumentasjon.</p></article>
+  </div>
+</section>
+
+<section id="kontakt" class="wrap">
+  <h2>Kontakt</h2>
+  <p><strong>E‑post:</strong> <a href="mailto:contact@interstellaruia.no">contact@interstellaruia.no</a></p>
+  <div class="sosial">
+    <a href="https://x.com/Intersspace" target="_blank" rel="noopener">X (Twitter)</a>
+    <a href="https://www.linkedin.com/company/innterstellarspace" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <p style="color:#a0a6b8;margin-top:8px">Org.nr 933 941 299 • Jon Lilletuns vei 9, 4879 Grimstad</p>
+</section>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+  <div>© <span id="year"></span> Interstellar UiA</div>
+  <div>Tidligere InterstellarSpace • Ny e‑post: <a href="mailto:contact@interstellaruia.no">contact@interstellaruia.no</a></div>
+</div></footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const vid = document.getElementById('hero-video');
+vid.muted = true; vid.volume = 0.6;
+document.addEventListener('visibilitychange', function(){ if (document.hidden) vid.pause(); else vid.play().catch(function(){}); });
+</script>
+</body>
+</html>
